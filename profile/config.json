@@ -1,0 +1,66 @@
+{
+  "username": "holisticbiscuit",
+  "name": "ricey",
+  "role": "Music producer / dev",
+  "location": "London, UK",
+  "avatar": "avatar.png",
+  "about": [
+    { "message": "building audio plugins in C++/JUCE and Rust", "date": "now" },
+    { "message": "shipping Claude Code tools: toolbox and delusion", "date": "this week" },
+    { "message": "forked T3 Code into biscuit-code and improved it", "date": "last month" },
+    { "message": "started making plugins for music production and engineering", "date": "Dec 2025" }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "JUCE", "icon": "juce" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "nih-plug", "icon": "line:plug" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Tauri", "icon": "tauri" },
+    { "name": "Luau", "icon": "luau" },
+    { "name": "Roblox Studio", "icon": "robloxstudio" },
+    { "name": "CesiumJS", "icon": "cesium" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Claude Code", "icon": "claude" },
+    { "name": "VS Code", "icon": "line:code" }
+  ],
+  "projects": [
+    {
+      "name": "delusion",
+      "url": "https://github.com/holisticbiscuit/delusion",
+      "description": "Ask for 10x. Land 100x. A Claude Code skill that turns your goal into an absurd, measurable target, then reports honestly what it achieved.",
+      "language": "Python",
+      "tags": ["claude-code", "skill"]
+    },
+    {
+      "name": "toolbox",
+      "url": "https://github.com/holisticbiscuit/toolbox",
+      "description": "Always-on router for Claude Code: picks the best installed skills for each task, names the chain in one line, runs it.",
+      "language": "JavaScript",
+      "tags": ["claude-code", "plugin"]
+    },
+    {
+      "name": "biscuit-code",
+      "url": "https://github.com/holisticbiscuit/biscuit-code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "tags": ["ai-agents", "remote"]
+    },
+    {
+      "name": "riceymusic.com",
+      "url": "https://github.com/holisticbiscuit/riceymusic.com",
+      "description": "Source for riceymusic.com, my music site.",
+      "language": "TypeScript",
+      "tags": ["music", "web"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/riceymusic/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/holisticbiscuit", "icon": "github" },
+    { "label": "Website", "url": "https://riceymusic.com", "icon": "line:globe" }
+  ]
+}
