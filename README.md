@@ -6,10 +6,10 @@
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Stack: C++, JUCE, Rust, nih-plug, TypeScript, Python, JavaScript, Node.js, React, Tauri, Luau, Roblox Studio, CesiumJS, Git, Claude Code, VS Code" width="100%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Stats (sample data): 412 commits, 23 PRs, 9 issues, 6 stars, 4 repos" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages (sample data): TypeScript 48%, Python 27%, JavaScript 21%, CSS 4%" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Stats: 132 commits, 0 PRs, 0 issues, 10 stars, 5 repos" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages: TypeScript 64%, JavaScript 18%, CSS 10%, HTML 4%, Other 4%" width="49%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contributions (sample data): 1,199 in the last year, current streak 1 day, longest streak 18 days" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contributions: 138 in the last year, current streak 4 days, longest streak 4 days" width="100%"></picture>
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" alt="Projects" width="100%"></picture>
 <br>
